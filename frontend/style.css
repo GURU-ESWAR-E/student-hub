@@ -1,0 +1,199 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main Background */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #090b1a;
+    color: white;
+    min-height: 100vh;
+    padding: 25px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+}
+
+nav h2 {
+    font-size: 26px;
+    letter-spacing: 2px;
+}
+
+nav span {
+    color: #a78bfa;
+}
+
+nav p {
+    color: #aaa;
+}
+
+/* Header */
+header {
+    text-align: center;
+    margin: 65px 0 45px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #aaa;
+    font-size: 16px;
+}
+
+/* Main Container */
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* Cards */
+.card {
+    background: linear-gradient(
+        145deg,
+        #1c2040,
+        #111429
+    );
+
+    border: 1px solid #34375c;
+    border-radius: 20px;
+
+    padding: 30px;
+    width: 100%;
+
+    box-shadow: 0 10px 35px #0008;
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #a78bfa;
+}
+
+.card h2 {
+    color: #c4b5fd;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #aaa;
+    margin-bottom: 22px;
+}
+
+/* Labels */
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #ddd;
+}
+
+/* Input Fields */
+input,
+select {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+
+    background: #0c1025;
+    color: white;
+
+    border: 1px solid #45496b;
+    border-radius: 10px;
+
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    border-color: #a78bfa;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 15px;
+
+    background: linear-gradient(
+        90deg,
+        #8b5cf6,
+        #06b6d4
+    );
+
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+
+    border: none;
+    border-radius: 10px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+    transform: scale(1.02);
+}
+
+/* Messages */
+#addMessage,
+#result {
+    margin-top: 20px;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+}
+
+#result {
+    background: #25294a;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+#result:empty {
+    display: none;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 65px;
+    color: #888;
+    line-height: 2;
+}
+
+/* Mobile Responsive */
+@media (max-width: 700px) {
+
+    .container {
+        flex-direction: column;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .card {
+        padding: 22px;
+    }
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>STUDENT<span>HUB.</span></h2>
+        <p>Smart Student Records</p>
+    </nav>
+
+    <!-- Main Heading -->
+    <header>
+        <h1>Welcome to Student Hub</h1>
+        <p>Manage your student records in one place.</p>
+    </header>
+
+    <!-- Main Sections -->
+    <main class="container">
+
+        <!-- Add Student Section -->
+        <section class="card">
+
+            <h2>✦ Add Student</h2>
+            <p>Enter student information below.</p>
+
+            <label>Student Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter student name">
+
+            <label>Department</label>
+            <select id="department">
+                <option value="">Select Department</option>
+                <option value="CSE">CSE</option>
+                <option value="ECE">ECE</option>
+                <option value="IT">IT</option>
+                <option value="EEE">EEE</option>
+                <option value="MECH">MECH</option>
+            </select>
+
+            <label>Roll Number</label>
+            <input type="text" id="roll"
+                   placeholder="Enter roll number">
+
+            <button onclick="addStudent()">
+                Add Student →
+            </button>
+
+            <p id="addMessage"></p>
+
+        </section>
+
+        <!-- Search Student Section -->
+        <section class="card">
+
+            <h2>⌕ Find Student</h2>
+            <p>Search student using roll number.</p>
+
+            <label>Roll Number</label>
+            <input type="text" id="searchRoll"
+                   placeholder="Enter roll number">
+
+            <button onclick="searchStudent()">
+                Search Student →
+            </button>
+
+            <div id="result"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Built with curiosity & code 💜</p>
+        <p>Student Hub © 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
