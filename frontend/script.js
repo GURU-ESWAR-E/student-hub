@@ -1,5 +1,5 @@
 // Backend address
-const API = "http://127.0.0.1:8000";
+const API = "https://student-hub-qnls.onrender.com";
 
 // FUNCTION 1: ADD STUDENT
 async function addStudent() {
